@@ -1,0 +1,41 @@
+/* National parity pass: shared rhythm, hierarchy, and personalized-service entry points. */
+.header-main{grid-template-columns:210px minmax(0,1fr) 294px;gap:12px}
+.gnb{gap:clamp(12px,1.7vw,26px)}
+.profile-head{height:40px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 11px;border:1px solid var(--line);border-radius:13px;background:#fff;color:#42516a;font-size:12px;white-space:nowrap}
+.profile-head>span{font-size:17px;color:#526eaa}
+.profile-head:hover,.profile-head:focus-visible{border-color:#b9c9e8;background:#f7f9ff;color:var(--blue)}
+.utility-right button:focus-visible,.header-actions button:focus-visible,.gnb button:focus-visible{outline:3px solid #8ca7e3;outline-offset:2px}
+.nav-item[aria-current="page"]{color:var(--blue)}
+.nav-item[aria-current="page"]:after{position:absolute;content:"";height:2px;bottom:0;left:0;right:0;background:var(--blue);border-radius:3px}
+.match-reason{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:9px}
+.match-reason-label{font-size:9px;font-weight:750;color:#5e6f87;margin-right:2px}
+.match-reason>span:not(.match-reason-label){padding:3px 7px;border-radius:20px;background:#f0f3f8;color:#53647b;font-size:9px;line-height:1.35}
+.policy-card .match-reason{margin:0 0 10px;padding-top:1px}
+.detail-side .eligibility .match-reason{margin:8px 0}
+.detail-side .eligibility p{margin:8px 0 0;color:#758298;font-size:10px;line-height:1.6}
+.profile-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 23px}
+.profile-shortcuts button{display:grid;grid-template-columns:34px 1fr;grid-template-rows:auto auto;align-items:center;column-gap:10px;text-align:left;padding:13px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.profile-shortcuts button:hover{transform:translateY(-2px);border-color:#cbd6e8;box-shadow:0 8px 22px rgba(31,47,75,.07)}
+.profile-shortcuts button>span{grid-row:1/3;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#f0f3f8;color:#536d9d;font-size:17px}
+.profile-shortcuts button>b{font-size:11px;color:#2e3a4d}
+.profile-shortcuts button>small{font-size:9px;color:#7a8799}
+.subscription-list{display:grid;gap:9px}
+.subscription-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;padding:17px;background:#fff;border:1px solid var(--line);border-radius:15px;transition:border-color .18s ease,box-shadow .18s ease}
+.subscription-row:hover{border-color:#cbd6e8;box-shadow:0 7px 20px rgba(31,47,75,.06)}
+.subscription-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#f0f3f8;color:#61769a;font-size:19px}
+.subscription-copy h3{margin:7px 0 3px;font-size:14px;letter-spacing:-.025em}
+.subscription-copy p{margin:0 0 5px;color:#6d7a8f;font-size:11px;line-height:1.6}
+.subscription-copy small{color:#8994a4;font-size:9px}
+.subscription-actions{display:flex;align-items:center;gap:7px}
+.subscription-actions .ghost-action{width:auto;white-space:nowrap;padding:9px 11px}
+.subscription-row .policy-card-top{display:flex;justify-content:space-between;gap:10px}
+.application-row{min-width:0}
+.application-row>div:first-child{min-width:0}
+.application-row .outline-btn{white-space:nowrap}
+.policy-grid{align-items:stretch}
+.policy-card{height:100%}
+.policy-bottom{margin-top:auto}
+@media(max-width:1120px){.header-main{grid-template-columns:200px minmax(0,1fr) auto}.gnb{display:none}.menu-toggle{display:block}.profile-head{width:40px;padding:0}.profile-head>b{display:none}}
+@media(max-width:760px){.header-main{grid-template-columns:minmax(0,1fr) auto;gap:8px}.header-actions{gap:6px}.profile-head,.icon-button,.menu-toggle{width:36px;height:36px;border-radius:11px}.profile-head>span{font-size:16px}.pocket-head{padding:0 8px}.profile-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.profile-shortcuts button{padding:11px 9px;grid-template-columns:30px 1fr;column-gap:8px}.profile-shortcuts button>span{width:30px;height:30px}.subscription-row{grid-template-columns:34px minmax(0,1fr);gap:10px;padding:12px}.subscription-mark{width:34px;height:34px;border-radius:10px}.subscription-copy h3{font-size:12px}.subscription-copy p{font-size:10px}.subscription-actions{grid-column:2;justify-content:flex-start;flex-wrap:wrap}.subscription-actions .outline-btn,.subscription-actions .ghost-action{font-size:10px;padding:8px 10px}.application-row{gap:9px}.application-row .outline-btn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.profile-shortcuts button,.subscription-row{transition:none}}
+

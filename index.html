@@ -10,10 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="parity-refinements.css">
 </head>
 <body>
   <div class="demo-ribbon"><span class="demo-dot"></span> INTERACTIVE DEMO <span class="ribbon-copy">화면·정책명·지원액은 서비스 구조 검토를 위한 예시이며 실제 신청되지 않습니다.</span><button id="resetDemo" class="ribbon-reset">시연 초기화</button></div>
-  <div class="utility"><div class="shell utility-inner"><div class="utility-left"><span>전국 정책 혜택을 한곳에서</span><a href="https://www.gov.kr/" target="_blank" rel="noopener">정부24 ↗</a><a href="https://www.bokjiro.go.kr/" target="_blank" rel="noopener">복지로 ↗</a></div><div class="utility-right"><button data-go="guide">이용안내</button><button data-go="community">도움·문의</button><button data-go="profile">로그인 <span class="user-name">시연 시민</span></button></div></div></div>
+  <div class="utility"><div class="shell utility-inner"><div class="utility-left"><span>전국 정책 혜택을 한곳에서</span><a href="https://www.gov.kr/" target="_blank" rel="noopener">정부24 ↗</a><a href="https://www.bokjiro.go.kr/" target="_blank" rel="noopener">복지로 ↗</a></div><div class="utility-right"><button data-go="sitemap">전체 메뉴</button><button data-go="guide">이용안내</button><button data-go="community">도움·문의</button><button data-go="profile">내 정보 <span class="user-name">시연 시민</span></button></div></div></div>
   <header class="site-header">
     <div class="shell header-main">
       <a class="brand" href="#home" aria-label="모아픽 홈"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span><b>모아픽</b><small>MOAPICK · 정책 혜택 마켓</small></span></a>
@@ -24,9 +25,9 @@
         <button class="nav-item" data-go="local">지역 탐색</button>
         <button class="nav-item" data-go="about">모아픽 소개</button>
       </nav>
-      <div class="header-actions"><button class="icon-button" id="alertButton" aria-label="알림"><svg class="bell-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="alert-count" id="alertCount">2</span></button><button class="pocket-head" data-go="pocket"><span>▱</span> 마이포켓 <b id="pocketCount">0</b></button><button class="menu-toggle" id="menuToggle" aria-label="전체 메뉴">☰</button></div>
+      <div class="header-actions"><button class="profile-head" data-go="profile" aria-label="내 정보로 이동"><span aria-hidden="true">♙</span><b>내 정보</b></button><button class="icon-button" id="alertButton" aria-label="알림"><svg class="bell-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="alert-count" id="alertCount">2</span></button><button class="pocket-head" data-go="pocket"><span>▱</span> 마이포켓 <b id="pocketCount">0</b></button><button class="menu-toggle" id="menuToggle" aria-label="전체 메뉴">☰</button></div>
     </div>
-    <div class="mega-wrap" id="megaWrap"><div class="shell mega-menu"><div><span class="eyebrow">DISCOVER</span><h3>필요한 정책을<br>내 방식대로 찾기</h3><p>전국 정책을 분야·지역·생활 조건별로 살펴보세요.</p></div><div class="mega-col"><b>정책 탐색</b><button data-go="catalog">전체 정책</button><button data-go="categories">분야별 정책</button><button data-go="local">지역별 정책</button></div><div class="mega-col"><b>내 혜택</b><button data-go="personal">맞춤 혜택</button><button data-go="calculator">혜택 계산</button><button data-go="pocket">마이포켓·신청현황</button></div><div class="mega-col"><b>모아픽</b><button data-go="about">서비스 소개</button><button data-go="guide">이용 안내</button><button data-go="community">정책 소통</button></div><button id="closeMega" class="mega-close" aria-label="전체 메뉴 닫기">×</button></div></div>
+    <div class="mega-wrap" id="megaWrap"><div class="shell mega-menu"><div><span class="eyebrow">DISCOVER</span><h3>필요한 정책을<br>내 방식대로 찾기</h3><p>전국 정책을 분야·지역·생활 조건별로 살펴보세요.</p></div><div class="mega-col"><b>정책 탐색</b><button data-go="catalog">전체 정책</button><button data-go="categories">분야별 정책</button><button data-go="local">지역별 정책</button></div><div class="mega-col"><b>내 혜택</b><button data-go="personal">맞춤 혜택</button><button data-go="calculator">혜택 계산</button><button data-go="pocket">마이포켓·신청현황</button><button data-go="subscriptions">관심 정책 알림</button></div><div class="mega-col"><b>모아픽</b><button data-go="about">서비스 소개</button><button data-go="guide">이용 안내</button><button data-go="community">정책 소통</button><button data-go="sitemap">전체 메뉴 보기</button></div><button id="closeMega" class="mega-close" aria-label="전체 메뉴 닫기">×</button></div></div>
   </header>
   <main id="app" class="shell" tabindex="-1"></main>
   <footer class="site-footer"><div class="shell"><div class="footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span><b>모아픽</b><small>MOAPICK · 정책 혜택 마켓</small></span></a><div class="footer-links"><button data-go="about">서비스 소개</button><button data-go="guide">이용안내</button><button data-go="community">문의·제안</button><a href="https://www.gov.kr/" target="_blank" rel="noopener">공식 정책 출처 ↗</a></div></div><div class="footer-bottom"><span>모아픽은 정책 탐색 경험 검토를 위한 시연용 프로토타입입니다.</span><span>정책 정보는 예시이며 정부·지자체의 공식 서비스가 아닙니다.</span></div></div></footer>
@@ -34,3 +35,4 @@
   <script src="app.js"></script>
 </body>
 </html>
+
